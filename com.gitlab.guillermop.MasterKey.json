@@ -1,7 +1,7 @@
 {
     "id": "com.gitlab.guillermop.MasterKey",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "master-key",
     "finish-args": [
@@ -58,8 +58,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/guillermop/master-key.git",
-                    "tag": "v1.9.1",
-                    "commit": "fd6918e19cc47a51e1fd0e2b2f98af679555fcaf",
+                    "tag": "v1.10.0",
+                    "commit": "891540c1c6883a23eb720c95c12c6737329f4324",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
