@@ -12,8 +12,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/33/c7/f9374c8939560ab22db1dd9dbe215b62d20f32634aeb7f259dc03c807b44/pycryptodome-4.2.0.tar.gz",
-                    "sha256": "21d7fdba239d6ef863d3d08388801c683453a3bb4897c2b27f27847aad89bdf7",
+                    "url": "https://files.pythonhosted.org/packages/70/b4/824650b6e99ea44e9f5c10f72e39f50f7d5c146cc0cc6378865d132e9666/pycryptodome-4.7.0.tar.gz",
+                    "sha256": "64bca4827d2cd3aa068645da98195797283b0ff5a1a4171576539bb537ccda55",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "pycryptodome"

@@ -39,8 +39,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/sqlcipher/sqlcipher/archive/v4.19.0.tar.gz",
-                    "sha256": "7075f96cbabe45b4ecfc2e6b1745a625f856f695b0827a5506ce9ed85b906aa0",
+                    "url": "https://github.com/sqlcipher/sqlcipher/archive/v4.21.0.tar.gz",
+                    "sha256": "d5dbdde14020dcfaf30467b76481d3ea69abfd587197ada3faa56da85749895e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 11213,
